@@ -31,7 +31,7 @@ jobs:
 
       - name: Build Tiffany APK
         run: |
-          unzip -q Tiffany-FFMAX-Companion-v1.4.0-Android-Source.zip -d source
+          unzip -q Tiffany-FFMAX-Companion-v1.5.0-Android-Source.zip -d source
           cd source/TiffanyFFMenu
           gradle --no-daemon --stacktrace clean :app:assembleDebug
 
